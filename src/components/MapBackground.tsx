@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
+import { MapContainer, TileLayer, Marker, Popup, ZoomControl, useMap } from 'react-leaflet';
 import L from 'leaflet';
 import MarkerClusterGroup from 'react-leaflet-cluster';
 import 'leaflet/dist/leaflet.css';
@@ -442,13 +442,14 @@ export default function MapBackground() {
                 scrollWheelZoom={true}
                 dragging={true}
                 doubleClickZoom={true}
-                className="h-full w-full cursor-grab active:cursor-grabbing"
+                className="h-full w-full cursor-grab active:cursor-grabbing [&_.leaflet-control-zoom_a]:w-11! [&_.leaflet-control-zoom_a]:h-11! [&_.leaflet-control-zoom_a]:leading-[44px]!"
             >
                 <TileLayer
                     url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
                     attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
                     maxZoom={19}
                 />
+                <ZoomControl position="bottomleft" zoomInTitle="放大地圖" zoomOutTitle="縮小地圖" />
                 <AnimatedMap />
 
                 {/* 渲染旅行地標 */}
@@ -461,7 +462,7 @@ export default function MapBackground() {
                                     <p className="text-sm opacity-80 mt-2 leading-relaxed">{spot.description}</p>
                                     <div className="mt-4 text-right">
                                         {spot.slug !== '#' ? (
-                                            <a href={`/posts/${spot.slug}`} className="inline-block text-xs bg-earth-accent text-earth-ocean px-4 py-2 rounded-full hover:bg-earth-text transition-colors duration-300 tracking-wider">
+                                            <a href={`/posts/${spot.slug}`} className="inline-flex min-h-11 items-center rounded-full bg-earth-text px-4 text-sm font-medium text-earth-ocean! hover:bg-earth-text/90 transition-colors tracking-wider">
                                                 閱讀旅誌
                                             </a>
                                         ) : (
