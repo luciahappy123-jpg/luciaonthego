@@ -18,6 +18,16 @@ slug: "sicily-2026"
 
 歐洲人帶寵物旅行，就跟我們帶隨身行李一樣自然，讓我再次大開眼界！😱
 
+![渡輪客運碼頭，準備啟程](/images/sicily-2026/sicily-7601.jpg)
+
+![Rich 在渡輪船艙內](/images/sicily-2026/sicily-7603.jpg)
+
+![渡輪上遇到的兩隻毛茸茸小朋友](/images/sicily-2026/sicily-7604.jpg)
+
+![兩隻小狗舒服地坐在寵物推車裡](/images/sicily-2026/sicily-7606.jpg)
+
+![Rich 與行李，渡輪抵達碼頭](/images/sicily-2026/sicily-7607.jpg)
+
 ## 卡塔尼亞：濃濃的義大利生活感
 
 傍晚抵達西西里島第二大城——**卡塔尼亞（Catania）**，隔天立刻展開探訪：
@@ -33,6 +43,38 @@ slug: "sicily-2026"
 有趣的是，這趟在這裡沒看到星巴克和達美樂。
 
 咖啡要濃、披薩要香，當然是自家出品最對味！🤣
+
+![卡塔尼亞古城的開闊廣場](/images/sicily-2026/sicily-7615.jpg)
+
+![聖阿加塔主教座堂外觀](/images/sicily-2026/sicily-7617.jpg)
+
+![巴洛克風格的主教座堂正面](/images/sicily-2026/sicily-7619.jpg)
+
+![教堂內部的拱廊與裝飾](/images/sicily-2026/sicily-7629.jpg)
+
+![卡塔尼亞的教堂圓頂](/images/sicily-2026/sicily-7621.jpg)
+
+![主教座堂廣場與大象噴泉](/images/sicily-2026/sicily-7622.jpg)
+
+![從高處俯瞰卡塔尼亞城市廣場](/images/sicily-2026/sicily-7627.jpg)
+
+![卡塔尼亞城市屋頂與遠方的埃特納火山](/images/sicily-2026/sicily-4830.jpg)
+
+![市中心的古羅馬圓形劇場遺跡](/images/sicily-2026/sicily-7612.jpg)
+
+![Rich 漫步卡塔尼亞街道](/images/sicily-2026/sicily-7646.jpg)
+
+![卡塔尼亞古城的噴泉與街巷](/images/sicily-2026/sicily-4844.jpg)
+
+![傳統市場上空的繽紛雨傘](/images/sicily-2026/sicily-4843.jpg)
+
+![Lucia 在熱鬧市區享用咖啡](/images/sicily-2026/sicily-4841.jpg)
+
+![義大利咖啡與甜點](/images/sicily-2026/sicily-7628.jpg)
+
+![貝里尼公園的綠蔭與階梯](/images/sicily-2026/sicily-7649.jpg)
+
+![Lucia 在貝里尼公園留影](/images/sicily-2026/sicily-7650.jpg)
 
 ## 埃特納活火山：冷風、冰雹與三千多公尺的風景
 
@@ -52,6 +94,28 @@ slug: "sicily-2026"
 
 **💪「幸好我有上來！」🤪**
 
+![火山熔岩遺跡中的房屋](/images/sicily-2026/sicily-7655.jpg)
+
+![搭乘纜車，穿越黑色火山地形](/images/sicily-2026/sicily-4871.jpg)
+
+![Lucia 在埃特納火山纜車內](/images/sicily-2026/sicily-4899.jpg)
+
+![Lucia 與 Rich 在火山上合照](/images/sicily-2026/sicily-7676.jpg)
+
+![Rich 在冷風中的火山坡地](/images/sicily-2026/sicily-7680.jpg)
+
+![火山坡地上的健行隊伍](/images/sicily-2026/sicily-7682.jpg)
+
+![沿著火山砂山坡前進](/images/sicily-2026/sicily-4884.jpg)
+
+![Lucia 與火山健行隊伍](/images/sicily-2026/sicily-4885.jpg)
+
+![火山口與殘雪](/images/sicily-2026/sicily-4883.jpg)
+
+![Lucia 在遼闊的火山地形中](/images/sicily-2026/sicily-4895.jpg)
+
+![在埃特納火山張開雙臂，享受眼前的風景](/images/sicily-2026/sicily-4878.jpg)
+
 ## 酒莊午餐：人生最好的平衡，就是先苦後甘
 
 下山後立刻無縫接軌另一個重要行程：
@@ -62,11 +126,85 @@ slug: "sicily-2026"
 
 **人生最好的平衡，就是先苦後甘。❤️**
 
+![酒莊葡萄園與遠方海岸](/images/sicily-2026/sicily-4904.jpg)
+
+![酒莊的石牆與拱頂](/images/sicily-2026/sicily-7685.jpg)
+
+![酒莊的葡萄酒展示](/images/sicily-2026/sicily-4912.jpg)
+
+![在西西里酒莊品飲的葡萄酒](/images/sicily-2026/sicily-4910.jpg)
+
+![酒莊品酒與午餐](/images/sicily-2026/sicily-7686.jpg)
+
+![Lucia 在酒莊享用午餐與美酒](/images/sicily-2026/sicily-4914.jpg)
+
 ## 陶爾米納：海景、火山、古城、美食一次擁有
 
 傍晚時光，來到西西里島最美小鎮——**陶爾米納（Taormina）**。
 
 **海景、火山、古城、美食，一次擁有。**
+
+![陶爾米納山城的夕陽與海岸](/images/sicily-2026/sicily-7692.jpg)
+
+![夕陽下的陶爾米納廣場](/images/sicily-2026/sicily-4922.jpg)
+
+![晚霞映照古城廣場](/images/sicily-2026/sicily-7693.jpg)
+
+![從古城拱門眺望遠山](/images/sicily-2026/sicily-7742.jpg)
+
+![Rich 在陶爾米納古希臘劇場](/images/sicily-2026/sicily-7748.jpg)
+
+![Lucia 在古劇場遺跡](/images/sicily-2026/sicily-4975.jpg)
+
+![從古劇場拱門欣賞遠方海岸](/images/sicily-2026/sicily-4969.jpg)
+
+![從陶爾米納俯瞰地中海](/images/sicily-2026/sicily-4970.jpg)
+
+![花叢與依山而建的陶爾米納城鎮](/images/sicily-2026/sicily-7749.jpg)
+
+![Rich 在古城狹窄的小巷](/images/sicily-2026/sicily-7787.jpg)
+
+![Lucia 在鮮花盛開的古城小巷](/images/sicily-2026/sicily-4994.jpg)
+
+![陶爾米納古城的夜景](/images/sicily-2026/sicily-7796.jpg)
+
+![古村 Bar Vitelli 的入口](/images/sicily-2026/sicily-5010.jpg)
+
+![Rich 在藤蔓掩映的 Bar Vitelli](/images/sicily-2026/sicily-5017.jpg)
+
+![Rich 在 Bar Vitelli 門口](/images/sicily-2026/sicily-7810.jpg)
+
+![Lucia 在古村店內留影](/images/sicily-2026/sicily-7802.jpg)
+
+![古村石砌餐館的內部](/images/sicily-2026/sicily-7803.jpg)
+
+![牆上的歷史照片與紀念物](/images/sicily-2026/sicily-7807.jpg)
+
+![電影《教父》的相關展示](/images/sicily-2026/sicily-7820.jpg)
+
+![石砌古村的拱門](/images/sicily-2026/sicily-5035.jpg)
+
+![Lucia 漫步古村石板街](/images/sicily-2026/sicily-5037.jpg)
+
+![古村教堂內部](/images/sicily-2026/sicily-5040.jpg)
+
+![古村山坡、教堂與遠方的海景](/images/sicily-2026/sicily-5047.jpg)
+
+![藍色陽傘與西西里島海灣](/images/sicily-2026/sicily-5048.jpg)
+
+![從高處俯瞰海灘和藍色陽傘](/images/sicily-2026/sicily-7825.jpg)
+
+![Lucia 品嚐義大利披薩](/images/sicily-2026/sicily-5055.jpg)
+
+![旅行途中在店內合照](/images/sicily-2026/sicily-7823.jpg)
+
+![可以遠眺海景的泳池](/images/sicily-2026/sicily-5061.jpg)
+
+![Lucia 與西西里島風情的彩繪陶瓷街景](/images/sicily-2026/sicily-5063.jpg)
+
+![Lucia 和 Rich 在彩色陶瓷街區用餐](/images/sicily-2026/sicily-5070.jpg)
+
+![在繽紛的西西里島街道上遇到的訪客](/images/sicily-2026/sicily-7844.jpg)
 
 ---
 
